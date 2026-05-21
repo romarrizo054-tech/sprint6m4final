@@ -35,3 +35,4 @@ El objetivo fue crear una plataforma con un **CRUD completo**, donde se puedan p
 
 ## link netfily
 
+shimmering-axolotl-48049d.netlify.app
