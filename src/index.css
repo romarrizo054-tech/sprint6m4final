@@ -1,0 +1,60 @@
+/* src/index.css */
+body {
+  margin: 0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: #ffffff;
+}
+
+/* Para que las imágenes no exploten si Tailwind no carga por un segundo */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.text-gradient {
+  background: linear-gradient(to right, #4c0519, #6b21a8);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Tarjeta Minimalista */
+.card-minimal {
+  background: rgb(172, 168, 224);
+  border: 1px solid #f1f5f9;
+  border-radius: 2rem;
+  padding: 1.5rem;
+  transition: all 0.4s ease;
+}
+
+.card-minimal:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 25px 50px -12px rgba(107, 33, 168, 0.1);
+  border-color: #e9d5ff;
+}
+
+/* Botones personalizados */
+.btn-market {
+  border-radius: 9999px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background-color: #8b5cf6; /* Lila */
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #7c3aed; /* Lila más oscuro */
+}
+
+.btn-outline {
+  background-color: #e9d5ff; /* Lila claro */
+  color: #7c3aed; /* Lila oscuro */
+  border: 2px solid #c4b5fd;
+}
+
+.btn-outline:hover {
+  background-color: #d8b4fe; /* Lila medio */
+}
